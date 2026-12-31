@@ -10,3 +10,6 @@ Sur iPhone : ouvrir le site dans Safari, Partager > Sur l’écran d’accueil.
 Hors ligne : après une première visite connectée, le jeu et ses ressources sont mis en cache. Les voix de l’appareil peuvent nécessiter une connexion.
 
 Créé avec amour par Papi (Jeddo) Ibtissam.
+
+## Lien familial
+[Ouvrir La Roue magique de Jeddo](https://inasr75-art.github.io/La-Roue-magique-de-Jeddo/) — disponible une fois le déploiement GitHub Pages terminé.
